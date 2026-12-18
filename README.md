@@ -18,7 +18,7 @@ Here is a list of recent projects I have been toying with on my free time. Feedb
 
 1. sage-glyco
 - Indexed intact N- and O-glycoproteomics search engine in Rust (Sage extension across HCD, sceHCD, CID, ETD, EThcD, and timsTOF-PASEF). [sage-glyco](https://github.com/RichardDShipman/sage-glyco)
-2. Glycopeptide Sequence Finder https://github.com/RichardDShipman/sage-glyco 
+2. Glycopeptide Sequence Finder 
 - A script for hunting (protease-digested) N/O/C-linked glycopeptides in protein/proteome FASTA files based on sequon (motif). It includes a zoo library of digested glycopeptides from various model organisms, common livestock & crops, sea critters and a host of fungus & viral pathogens. [Glycopeptide_Sequence_Finder](https://github.com/RichardDShipman/Glycopeptide_Sequence_Finder)
 3. Glycoproteomics Graph Tool 
 - Neo4j based graph knowledge base for storing glycoproteomics records in context to the central dogma of molecular biology. [Glycoproteomics_Graph_Tool](https://github.com/RichardDShipman/Glycoproteomics_Graph_Tool)
