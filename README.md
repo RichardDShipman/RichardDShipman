@@ -14,15 +14,17 @@ I have a Master's degree in Omics Data Analysis from the University of Vic - Cen
 
 ## Recent and Ongoing Projects
 
-Here is a list of recent projects I have been toying with on my free time.
+Here is a list of recent projects I have been toying with on my free time. Feedback is always welcome! :)
 
-1. Glycopeptide Sequence Finder 
+1. sage-glyco
+- Indexed intact N- and O-glycoproteomics search engine in Rust (Sage extension across HCD, sceHCD, CID, ETD, EThcD, and timsTOF-PASEF). [sage-glyco](https://github.com/RichardDShipman/sage-glyco)
+2. Glycopeptide Sequence Finder https://github.com/RichardDShipman/sage-glyco 
 - A script for hunting (protease-digested) N/O/C-linked glycopeptides in protein/proteome FASTA files based on sequon (motif). It includes a zoo library of digested glycopeptides from various model organisms, common livestock & crops, sea critters and a host of fungus & viral pathogens. [Glycopeptide_Sequence_Finder](https://github.com/RichardDShipman/Glycopeptide_Sequence_Finder)
-2. Glycoproteomics Graph Tool 
+3. Glycoproteomics Graph Tool 
 - Neo4j based graph knowledge base for storing glycoproteomics records in context to the central dogma of molecular biology. [Glycoproteomics_Graph_Tool](https://github.com/RichardDShipman/Glycoproteomics_Graph_Tool)
-3.  Glycopeptide Proteoform Generator 
+4.  Glycopeptide Proteoform Generator 
 - A script to generate proteoforms by reading glycopeptide data from a CSV file, with limits on the number of proteoforms, saving results in both CSV and text file formats for each protein. [Glycopeptide_Proteoform_Generator](https://github.com/RichardDShipman/Glycopeptide_Proteoform_Generator)
-4. Cross Species Pathway Analysis Pipeline
+5. Cross Species Pathway Analysis Pipeline
   - The Cross-Species Pathway Analysis Pipeline is an automated workflow designed to compare enzymatic pathways, such as the N-linked glycosylation pathway, across of species by integrating NCBI Datasets, BLAST+, and standard bioinformatics tools. [cross_species_pathway_analysis_pipeline](https://github.com/RichardDShipman/cross_species_pathway_analysis_pipeline)
 
 ## Past Projects
