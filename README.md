@@ -1,6 +1,6 @@
 # Richard Shipman
 
-Bioinformatics consultant specializing in computational glycoproteomics and mass-spectrometry data analysis. I build tools that help researchers identify, analyze, and interpret glycopeptides across biological systems.
+Bioinformatics consultant specializing in computational glycoproteomics and mass-spectrometry data analysis. I build tools that help researchers identify, analyze, and interpret molecular sequences across biological systems.
 
 **Current focus:** Building computational tools and workflows for glycoproteomics, proteomics, and multi-omics research.
 
