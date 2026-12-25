@@ -1,16 +1,13 @@
-# Hi there 👋
+# Richard Shipman
 
-<!--
-**RichardDShipman/RichardDShipman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
--->
+Bioinformatics consultant specializing in computational glycoproteomics and mass-spectrometry data analysis. I build tools that help researchers identify, analyze, and interpret glycopeptides across biological systems.
 
-I am a bioinformatics consultant specializing in omics data and glycobiology with a background in applied science, concentrating in biochemistry and molecular biology. 
+**Current focus:** Building computational tools and workflows for glycoproteomics, proteomics, and multi-omics research.
 
-I am open for projects in bioinformatics and omics data analysis. Reach out and connect via LinkedIn. [Link](https://www.linkedin.com/in/richard-shipman/) 
+**Background:** MSc in Omics Data Analysis; BSc in Applied Science, with a concentration in Biochemistry and Molecular Biology.
 
-Throughout my life, I’ve been tinkering with computers and the outdoors, which naturally led me to support the projects I pursue. Past experiences involved developing computational glyco- and proteomics tools that enable the discovery and application of novel phosphopeptides and glycopeptides with desired properties.  
-
-I have a Master's degree in Omics Data Analysis from the University of Vic - Central University of Catalonia (UVic-UCC) and I got my Bachelor's degree from University of Wisconsin-Stout in Applied Science - Biochemistry and Molecular Biology. I enjoy exploring and dabbling in the intersection of different omics fields with the aid of computational tools. As for recent projects, I am researching at the University of Valencia on the glycovirology of rotaviruses. The projects listed below highlight some of those adventures. 
+**Interested in:** Bioinformatics consulting and collaborative research.
+[Connect with me on LinkedIn](https://www.linkedin.com/in/richard-shipman/)
 
 ## Recent and Ongoing Projects
 
@@ -47,7 +44,7 @@ Here is a list of past projects I have worked on, with links to related GitHub r
 
 ## 🛠️ Technical Skill Stack
 
-* **Languages:** Python, R, Bash
+* **Languages:** Python, R, Rust, Bash
 * **Data Management:** SQL, Neo4j - Cypher
 * **Data Visualization:** R Shiny, Neodash, ggplot2
 * **Bioinformatics:** Omics Data Analysis, Computational Mass Spectrometry, Proteomics, Glycomics, Glycoproteomics
