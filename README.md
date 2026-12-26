@@ -7,6 +7,7 @@ Bioinformatics consultant specializing in computational glycoproteomics and mass
 **Background:** MSc in Omics Data Analysis; BSc in Applied Science, with a concentration in Biochemistry and Molecular Biology.
 
 **Interested in:** Bioinformatics consulting and collaborative research.
+
 [Connect with me on LinkedIn](https://www.linkedin.com/in/richard-shipman/)
 
 ## Recent and Ongoing Projects
@@ -159,3 +160,5 @@ Couple of the starters projects I am working on for LLM agent use in computation
       * *Experiment Biology 2017 – The American Society for Biochemistry and molecular Biology*
 
 -----
+
+[GihHub](https://github.com/RichardDShipman)
