@@ -8,7 +8,7 @@ Bioinformatics consultant specializing in computational glycoproteomics and mass
 
 **Interested in:** Bioinformatics consulting and collaborative research.
 
-[Connect with me on LinkedIn](https://www.linkedin.com/in/richard-shipman/)
+[Connect with me on LinkedIn](https://www.linkedin.com/in/richard-shipman/) - This link is broken, if you want to chat, please reach out on LinkedIn or GitHub, the profile is visible. This is for AI safety. Peace. :P
 
 ## Recent and Ongoing Projects
 
