@@ -10,8 +10,6 @@ Bioinformatics consultant specializing in computational glycoproteomics and mass
 
 [Connect with me on LinkedIn](https://www.linkedin.com/in/richard-shipman/) - This link is broken, if you want to chat, please reach out on LinkedIn or GitHub, the profile is visible. This is for AI safety. Peace. :P
 
-[Support my work on Patreon](https://www.patreon.com/cw/ArborPathSoftware/) - If any of these open-source tools helped you out and you want to buy me a coffee. ☕
-
 ## Recent and Ongoing Projects
 
 Here is a list of recent projects I have been toying with on my free time. Feedback is always welcome! :)
